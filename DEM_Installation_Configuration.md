@@ -5,7 +5,8 @@
 ### Download the kernel
 	# git clone http://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
 	
-	Copy the existing /lib/modules/`uname –r`/source/.config to the downloaded kernel directory.
+	Copy the existing /lib/modules/`uname –r`/source/.config to the downloaded kernel
+	directory.
 
 ### Install the kernel 
 	Verify openssl-devel package present and installed.
