@@ -8,7 +8,8 @@
 	https://github.com/akheron/jansson.git
 	
 	If target system is behind a ‘head’ node and does not have access to the internet clone on 
-	a system with access, then build without installing then tar and copy tar file to remote system
+	a system with access, then build without installing then tar and copy tar file to remote 
+	system
 
 ### Libraries Required
 		libcurl-devel
