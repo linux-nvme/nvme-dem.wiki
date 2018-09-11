@@ -12,7 +12,7 @@ Targets can either configure through configfs or nvmet-cli
   * Asynchronous Event Notification of changes to provisioned remote subsystems
 
 ## More Detail
-  * [](Usage Models)
+  * [Usage Models](DEM_Usage)
   * [Project Components](DEM_Components)
   * [Management Modes](DEM_Modes)
   * [Architectural Flow](DEM_Flow)
