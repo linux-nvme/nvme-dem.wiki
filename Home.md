@@ -12,12 +12,12 @@ Targets can either configure through configfs or nvmet-cli
   * Asynchronous Event Notification of changes to provisioned remote subsystems
 
 ## More Detail
-  * [[DEM:Models|Usage Models]]
-  * [[DEM:Components|Project Components]]
-  * [[DEM:Modes|Management Modes]]
-  * [[DEM:Flow|Architectural Flow]]
-  * [[DEM:Installation|How to Install DEM]]
-  * [[DEM:Groups|Interpretation of Redfish Zones]]
+  * [Usage Models](DEM_Models)
+  * [Project Components](DEM_Components)
+  * [Management Modes](DEM_Modes)
+  * [Architectural Flow](DEM_Flow)
+  * [How to Install DEM](DEM_Installation)
+  * [Interpretation of Redfish Zones](DEM_Groups)
 
 
 
