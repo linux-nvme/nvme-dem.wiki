@@ -18,6 +18,7 @@ Targets can either configure through configfs or nvmet-cli
   * [Architectural Flow](DEM_Flow)
   * [How to Install DEM](DEM_Installation)
   * [Interpretation of Redfish Zones](DEM_Groups)
+  * [DEM Usage Tutorial](DEM_Tutorial)
 
 
 
