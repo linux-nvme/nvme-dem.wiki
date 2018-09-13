@@ -1,6 +1,6 @@
 ## How to set up a DEM Managed Cluster
 
-  * [System Configuration](DEM_Installation_Configuration)
+  * [System Configuration](DEM_Installation_Config)
   * [Build and Install](DEM_Installation_Build)
   * [Service Configuration](DEM_Installation_Service)
   * [Starting NVMe-oF Drivers](DEM_Installation_Drivers)
