@@ -11,6 +11,12 @@ Targets can either configure through configfs or nvmet-cli
   * Resource enumeration for provisioning remote NVMe resources
   * Asynchronous Event Notification of changes to provisioned remote subsystems
 
+## DEM Project enables
+  * Support for NVMe-oF RDMA Transport
+  * Support for NVMe-oF TCP Transport
+  * Support for NVMe-oF In-kernel Target driver
+  * Support for NVMe-oF SPDK Target driver
+
 ## More Detail
   * [Usage Models](DEM_Usage)
   * [Project Components](DEM_Components)
