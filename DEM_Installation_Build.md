@@ -20,8 +20,8 @@
 
 ### Build and install
 
-<br>For a list of configuration options use "./configure --help". <br/>
-<br>Specific options to dem are: <br/>
+<br>For a list of configuration options use "./configure --help". <br>
+<br>Specific options to dem are:
 	--enable-debug                  Turn on debugging
 	--enable-nvmeof-tracing         Turn on tracing nvme-of commands
 	--enable-extra-security-cflags  Turn on extra_security_cflags
