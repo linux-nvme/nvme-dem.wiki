@@ -1,7 +1,7 @@
 ## Build and Install
 
 ### Repository
-	$ git clone https://gitlab.com/nvme-over-fabrics/nvme-dem.git 
+	$ git clone https://github.com/linux-nvme/nvme-dem.git 
 
 ### Pulled as part of make (if not copied to mongoose/.git and jansson/.git)
 	https://github.com/cesanta/mongoose.git
