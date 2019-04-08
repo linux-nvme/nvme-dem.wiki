@@ -8,7 +8,7 @@
 	https://github.com/akheron/jansson.git
 	
 	If target system is behind a ‘head’ node and does not have access to the internet, clone 
-	on a system with access, then build without installing. Then tar and copy tar file to 
+	on a system with access, then build without installing. Tar build directory and copy resulting tar file to 
 	remote system.
 
 ### Libraries Required
