@@ -19,15 +19,8 @@
 		libibverbs-devel
 
 ### Build and install
-	$ ./autoconf.sh
-	$ ./configure
-	$ make
-	
-	As root, run the following
-	# make install
 
 For a list of configuration options use "./configure --help". Specific options to dem are:
-
 	--enable-debug                  Turn on debugging
 	--enable-nvmeof-tracing         Turn on tracing nvme-of commands
 	--enable-extra-security-cflags  Turn on extra_security_cflags
@@ -35,5 +28,13 @@ For a list of configuration options use "./configure --help". Specific options t
 	Optional Packages:
 	--with-spdk             enable endpoint manager to support spdk target
 	--with-configfs         enable endpoint manager to support in-kernel target
+
+	$ ./autoconf.sh
+	$ ./configure
+	$ make
+	
+	As root, run the following
+	# make install
+
 
 **Man pages for dem-hac, dem-sc, dem-dc, and dem are available after installation**
