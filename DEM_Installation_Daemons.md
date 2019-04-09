@@ -64,7 +64,6 @@ _Starting either in-band or out-of-band DEM reports enumerated devices and inter
 
 _If run in debug-mode the DEM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
-
 ### DEM Auto Connect
 
 **Optional component to enable Hosts to connect to DEM and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages**
