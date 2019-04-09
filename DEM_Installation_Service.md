@@ -2,7 +2,7 @@
 
 **Edit /etc/nvme/nvmeof.conf to enable appropriate component.**
 
-**Following is an example for system that serves as both an RDMA Host and an RDMA Target and using nullb0 for device and manually starts DEM**
+**Following is an example for system that serves as both an RDMA Host and an RDMA Target, uses nullb0 for device and manually starts DEM**
 
 	PCI_HOST_LOAD=no
 	NVMEOF_HOST_LOAD=yes
