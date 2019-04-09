@@ -7,9 +7,10 @@
 	https://github.com/cesanta/mongoose.git
 	https://github.com/akheron/jansson.git
 	
-	If target system is behind a ‘head’ node and does not have access to the internet, clone 
-	on a system with access, then build without installing. Tar build directory and copy resulting tar file to 
-	remote system.
+	If target system is behind a ‘head’ node and does not have access to the internet:
+        1. clone on a system with internet access
+        2. On the system with internet access build without installing
+        3. Tar build directory and copy resulting tar file to remote system
 
 ### Libraries Required
 		libcurl-devel
