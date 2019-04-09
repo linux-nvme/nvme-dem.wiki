@@ -1,5 +1,12 @@
 ## Manually Starting Daemons and Tools
 
+To start using the DEM Management Suite, start the daemons.
+In detail
+1. start the DEM Endpoint Manager (DEM-EM) daemon if you want to remotely manage configuration of a given Target system.  
+2. Start the DEM Discovery controller (DEM) to enable web-based or command-line-interface management for managing remote targets.
+3. Optionally start the DEM Host Auto Connect (DEM-AC) to enable Hosts to discovery their provisioned remote resources and auto-connect to each of those provisioned remote subsystems. 
+4. Optionally start the DEM Monitor Utility (DEM-DM) to enable monitoring on each Host for updates to Discovery Log-pages and changes to provisioned resources.
+
 ### DEM Endpoint Manager
 
 **Optional mechanism for In-band or out-of-band configuration of each Target.**  
