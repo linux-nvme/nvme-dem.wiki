@@ -4,7 +4,6 @@
 
 **Following are examples for system that serves as both an RDMA Host and an RDMA Target, uses nullb0 for device and manually starts DEM all on the same system**
 
-
 To manually start both DEM_AC and DEM_EM:
 
 	PCI_HOST_LOAD=no
@@ -21,7 +20,10 @@ To manually start both DEM_AC and DEM_EM:
 	START_DEM_AC=no
 	START_DEM_EM=no
 
-To automatically start both DEM_AC and DEM_EM: 
+
+
+To automatically start both DEM_AC and DEM_EM:
+
 	PCI_HOST_LOAD=no
 	NVMEOF_HOST_LOAD=yes
 	  RDMA_HOST_LOAD=yes
