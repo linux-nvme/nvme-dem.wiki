@@ -1,4 +1,4 @@
-# DEM Project Components (DM/EM/AC/DEM)
+# DEM Project Components (DEM/EM/AC/DM)
 
 ![](https://github.com/linux-nvme/nvme-dem/blob/master/files/wiki/picture5.png)
 ----
