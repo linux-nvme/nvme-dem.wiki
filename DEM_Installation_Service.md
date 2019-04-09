@@ -18,7 +18,7 @@
 	START_DEM_DM=no
 	START_DEM_EM=no
 	#DEM_AC_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 4422"
-	#Choose a method for managing the endpoint:
+	#Choose a method for managing the endpoint as follows.
 	#To start the endpoint manager in in-band mode:
 	#DEM_EM_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 22334" 
 	#To start the endpoint manager in out-of-band mode:
