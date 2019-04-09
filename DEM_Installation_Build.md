@@ -14,7 +14,7 @@
         4. copy resulting tar file to remote system
 
 ### Libraries Required for a RedHat distribution installation.  
-Similar libraries may be required for other distributions.
+### Similar libraries may be required for other distributions.
 		libcurl-devel
 		librdmacm-devel
 		libpthread-devel
