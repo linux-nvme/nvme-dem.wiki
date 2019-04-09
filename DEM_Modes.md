@@ -10,4 +10,4 @@
   * The DEM Administrator has the ability to assign individual Target resources to NVMe-oF Port ID and Subsystems/Namespaces. 
 
 ## Out-of-Band Management
-  * The Out-of-Band management mode operates the same as In-band management mode however uses a RESTful interface to communicate with the EM.
+  * The Out-of-Band management mode operates the same as In-band management mode however uses a RESTful interface to communicate with the DEM-EM.
