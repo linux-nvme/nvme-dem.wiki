@@ -3,9 +3,9 @@
 
 ### Logging into the DEM web interface
 
-Enter the IP Address of the node running 'dem-dc'.
+Enter the IP Address of the node running 'dem'.
 
-Enter the Port ID as specified in arguments when starting 'dem-dc'.  Default Port ID is '22345'
+Enter the Port ID as specified in arguments when starting 'dem'.  Default Port ID is '22345'
 
 Default login user: 'dem'
 
