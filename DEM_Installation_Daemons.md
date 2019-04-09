@@ -7,7 +7,7 @@ To start using the DEM Management Suite, start the daemons.
 3. Optionally start the DEM Host Auto Connect (DEM-AC) to enable Hosts to discovery their provisioned remote resources and auto-connect to each of those provisioned remote subsystems. 
 4. Optionally start the DEM Monitor Utility (DEM-DM) to enable monitoring on each Host for updates to Discovery Log-pages and changes to provisioned resources.
 
-    Detailed instructions:
+   Detailed instructions:
 
 ### DEM Endpoint Manager
 
