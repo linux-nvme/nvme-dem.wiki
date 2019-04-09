@@ -43,4 +43,4 @@
 	# make install
 
 
-**Man pages for dem-hac, dem-sc, dem-dc, and dem are available after installation**
+**Man pages for dem-ac, dem-em, dem-dm, and dem are available after installation**
