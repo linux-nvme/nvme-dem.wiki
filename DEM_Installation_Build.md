@@ -29,13 +29,13 @@
 
         For a list of configuration options use "./configure --help". <br>
         Specific options to dem are:
-	--enable-debug                  Turn on debugging
-	--enable-nvmeof-tracing         Turn on tracing nvme-of commands
-	--enable-extra-security-cflags  Turn on extra_security_cflags
+		--enable-debug                  Turn on debugging
+		--enable-nvmeof-tracing         Turn on tracing nvme-of commands
+		--enable-extra-security-cflags  Turn on extra_security_cflags
 
 	Optional Packages:
-	--with-spdk             enable endpoint manager to support spdk target
-	--with-configfs         enable endpoint manager to support in-kernel target
+		--with-spdk             enable endpoint manager to support spdk target
+		--with-configfs         enable endpoint manager to support in-kernel target
 
 	$ make
 	
