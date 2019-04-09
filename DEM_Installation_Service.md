@@ -39,6 +39,6 @@ To automatically start both DEM_AC and DEM_EM:
 	START_DEM_AC=yes
 	DEM_AC_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 4422"
 	START_DEM_EM=yes
-	#Uncomment one of the DEM_EM_OPTS lines below to choose either in-band on an RDMA fabric or out-of-band management 
+	#Uncomment one DEM_EM_OPTS line below to choose in-band on an RDMA fabric or out-of-band mgmt:
 	#DEM_EM_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 22334" 
 	#DEM_EM_OPTS="-p 22345"
