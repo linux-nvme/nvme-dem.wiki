@@ -1,14 +1,14 @@
 ## Manually Starting Daemons and Tools
 
-### DEM Supervisory Controller
+### DEM Endpoint Manager
 
 **Optional mechanism for In-band or out-of-band configuration of each Target.**  
 
 _Only needed if a systems administrator will be remotely managing remote NVMe resources._
 
-**Configure fabric interface(s) the Supervisory Controller will report to the Discovery Controller.**
+**Configure fabric interface(s) the Endpoint Manager will report to the DEM (Discovery Controller).**
 
-_This is the fabric interface the Discovery Controller will use for NVMe-oF._
+_This is the fabric interface the DEM will use for NVMe-oF._
 
 _This is done via files ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’ and ‘signature’ are reserved)._
 
@@ -20,29 +20,29 @@ _This is done via files ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘con
 	TRADDR=192.168.22.1
 	TRSVCID=4420
 
-**Start Target Supervisory Controller specifying ‘management mode’**
+**Start Target Endpoint Manager specifying ‘management mode’**
 
-_This is the mechanism the DEM-DC will use to communicate to the DEM-SC_
+_This is the mechanism the DEM will use to communicate to the DEM-EM_
 
 _This is only used for configuration purposes._
 
 **Out-of-Band** management mode specifying RESTful interfaces on port 22334
 
-	# dem-sc -p 22334
+	# dem-em -p 22334
 
 **In-Band** management mode on rdma ipv4 address “192.168.22.1” The Service ID is definable, but cannot be “4420”
 
-	# dem-sc -t rdma -f ipv4 -a 192.168.22.1 -s 4423
+	# dem-em -t rdma -f ipv4 -a 192.168.22.1 -s 4423
 
-_Starting either in-band or out-of-band DEM-SC reports enumerated devices and interfaces_
+_Starting either in-band or out-of-band DEM-EM reports enumerated devices and interfaces_
 
-_If run in debug-mode the DEM-SC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
+_If run in debug-mode the DEM-EM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
 ### DEM Discovery Controller
 
-**Configure fabric interface(s) for Host communication to Discovery Controller.**
+**Configure fabric interface(s) for Host communication to the DEM Discovery Controller.**
 
-_This is the fabric interface DEM-DC listens on for Hosts to connect and request Discovery Log Pages._
+_This is the fabric interface DEM listens on for Hosts to connect and request Discovery Log Pages._
 
 _This is done via ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’ and ‘signature’ are reserved)._
 
@@ -58,29 +58,29 @@ _This is done via ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’
 
 _Default HTTP port is 22345_
 
-	# dem-dc –p <HTTP port id>
+	# dem –p <HTTP port id>
 
-_Starting either in-band or out-of-band DEM-DC reports enumerated devices and interfaces_
+_Starting either in-band or out-of-band DEM reports enumerated devices and interfaces_
 
-_If run in debug-mode the DEM-DC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
+_If run in debug-mode the DEM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
 
-### DEM Host Auto Connect
+### DEM Auto Connect
 
-**Optional component to enable Hosts to connect to DEM-DC and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages**
+**Optional component to enable Hosts to connect to DEM and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages**
 
-**Starting Host Auto Connect to address of the Discovery Controller**
+**Starting Auto Connect to address of the Discovery Controller**
 
-	# dem-hac -t rdma -f ipv4 -a 192.168.22.2 -s 4422
+	# dem-ac -t rdma -f ipv4 -a 192.168.22.2 -s 4422
 
-_Starting either in-band or out-of-band DEM-HAC reports enumerated devices and interfaces_
+_Starting either in-band or out-of-band DEM-AC reports enumerated devices and interfaces_
 
-_If run in debug-mode the DEM-HAC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
+_If run in debug-mode the DEM-AC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
 ### DEM Monitor Utility
 
-**Optional component to enable Hosts to monitor DEM-DC and report provisioned NVMe resources as defined by Discovery Log Pages**
+**Optional component to enable Hosts to monitor DEM-DM and report provisioned NVMe resources as defined by Discovery Log Pages**
 
-**Starting Monitor to address of the Discovery Controller**
+**Starting Monitor and point it to the address of the DEM Discovery Controller**
 
-	# dem-mon -t rdma -f ipv4 -a 192.168.22.2 -s 4422
+	# dem-dm -t rdma -f ipv4 -a 192.168.22.2 -s 4422
