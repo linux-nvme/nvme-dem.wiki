@@ -33,7 +33,7 @@
 		--enable-nvmeof-tracing         Turn on tracing nvme-of commands
 		--enable-extra-security-cflags  Turn on extra_security_cflags
 
-	Optional Packages:
+        Optional Packages:
 		--with-spdk             enable endpoint manager to support spdk target
 		--with-configfs         enable endpoint manager to support in-kernel target
 
