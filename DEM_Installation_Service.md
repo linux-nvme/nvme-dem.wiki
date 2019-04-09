@@ -19,8 +19,7 @@
 	START_DEM_EM=no
 	#DEM_AC_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 4422"
 	#To start the endpoint manager in in-band mode on an RDMA fabric,
-	#select "NVMEOF_TARGET_LOAD=yes" and "RDMA_TARGET_LOAD=yes"
-	#and uncomment the line below:
+	#select "NVMEOF_TARGET_LOAD=yes" and "RDMA_TARGET_LOAD=yes" and uncomment the line below:
 	#DEM_EM_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 22334" 
 	#To start the endpoint manager in out-of-band mode uncomment the line below:
 	#DEM_EM_OPTS="-p 22345" 
