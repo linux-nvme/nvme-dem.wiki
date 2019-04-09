@@ -23,6 +23,10 @@
 
 ### Build and install
 
+	$ ./autoconf.sh
+
+	$ ./configure
+
 #### For a list of configuration options use "./configure --help". <br>
 #### Specific options to dem are:
 	--enable-debug                  Turn on debugging
@@ -33,8 +37,7 @@
 	--with-spdk             enable endpoint manager to support spdk target
 	--with-configfs         enable endpoint manager to support in-kernel target
 
-	$ ./autoconf.sh
-	$ ./configure
+
 	$ make
 	
 	As root, run the following
