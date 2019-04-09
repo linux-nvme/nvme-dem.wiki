@@ -15,11 +15,14 @@
 	  TCP_TARGET_LOAD=no
 	  NULL_BLK_TARGET_LOAD=yes
 	START_DEM_AC=no
-	START_DEM_DM=no
-	START_DEM_EM=no
 	#DEM_AC_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 4422"
-	#To start the endpoint manager in in-band mode on an RDMA fabric,
+	START_DEM_DM=no
+	#Choose 'no' below to manually start the endpoint manager.
+	START_DEM_EM=no
+	#Else, chose 'yes' and uncomment one of the DEM_EM_OPTS lines below to automatially start DEM_EM
+	# 1: to start DEM_EM in in-band mode on an RDMA fabric
 	#    select "NVMEOF_TARGET_LOAD=yes" and "RDMA_TARGET_LOAD=yes" and uncomment the line below:
 	#DEM_EM_OPTS="-t rdma -f ipv4 -a 192.168.1.1 -s 22334" 
-	#To start the endpoint manager in out-of-band mode uncomment the line below:
-	#DEM_EM_OPTS="-p 22345" 
+	# 2: to start the endpoint manager in out-of-band mode uncomment the line below:
+	#DEM_EM_OPTS="-p 22345"
+ 
