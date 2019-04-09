@@ -14,6 +14,6 @@
 	# modprobe nvme-rdma
 	# modprobe nvmet-rdma
 	# modprobe null-blk
-		Optional parameters for null-blk:
+		Example optional parameters for null-blk:
 		bs=4096
 		submit_queues=48
