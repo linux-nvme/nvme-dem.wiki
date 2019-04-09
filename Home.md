@@ -15,7 +15,7 @@ Targets can either configure through configfs or nvmet-cli
   * RDMA Transport
   * TCP Transport
   * In-kernel Host and Target drivers
-  * SPDK Target driver
+  * SPDK Target driver (as of Q4-2018)
 
 ## More Detail
   * [Usage Models](DEM_Usage)
