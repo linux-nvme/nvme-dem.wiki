@@ -57,7 +57,9 @@ _This is done via ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’
 
 Example RDMA interface on IP-Address “192.168.22.2”.  If the TRSVCID is not present in a given configuration file, the default TRSVCID for that interface is the pre-assigned NVMe-oF ID "4420".  
 
-Note: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***MAY ONLY be used if the DEM Discovery Controller is NOT co-located with an NVMe-oF Target driver***.  
+Note 1: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***MAY ONLY be used if the DEM Discovery Controller is NOT co-located with an NVMe-oF Target driver***.
+
+Note 2: If the DEM Discovery Controller and DEM Endpoint Manager ***are co-located*** this file will be used by both services to define interfaces used for communication with Hosts.
 
 	#This is a comment
 	TRTYPE=rdma
