@@ -79,11 +79,15 @@ _If run in debug-mode the DEM will not start as a daemon, and all output will be
 
 ### DEM Auto Connect
 
-**Optional component to enable Hosts to connect to DEM and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages**
+**Optional component to enable Hosts to connect to a Discovery controller (DEM or NVMe-oF Target) and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages**
 
-**Starting Auto Connect to address of the Discovery Controller**
+**Starting Auto Connect to address of the DEM Discovery Controller**
 
 	# dem-ac -t rdma -f ipv4 -a 192.168.22.2 -s 4422
+
+**Starting Auto Connect to address of an NVMe-oF Target Discovery Controller**
+
+	# dem-ac -t rdma -f ipv4 -a 192.168.22.200 -s 4420
 
 _Starting either in-band or out-of-band DEM-AC reports enumerated devices and interfaces_
 
@@ -96,3 +100,7 @@ _If run in debug-mode the DEM-AC will not start as a daemon, and all output will
 **Starting Monitor and point it to the address of the DEM Discovery Controller**
 
 	# dem-dm -t rdma -f ipv4 -a 192.168.22.2 -s 4422
+
+**Starting Monitor and point it to the address of an NVMe-oF Target Discovery Controller**
+
+	# dem-dm -t rdma -f ipv4 -a 192.168.22.200 -s 4420
