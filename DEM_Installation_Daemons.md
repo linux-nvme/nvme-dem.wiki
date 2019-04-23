@@ -23,11 +23,11 @@ _This is done via files ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘con
 
 Example RDMA interface on IP-Address “192.168.22.1”.  Note: The specification of a TRSVCID is an indication that the DEM should use this transport for Hosts to connect for retrieval of Discovery Log pages. The TRSVCID in the example below is ***not*** used by the Endpoint Manager - TRSVCID used by Target drivers are assigned by administrator through DEM configuration. This TRSVCID is ***only*** used by the DEM daemon.
 
-	#This is a comment
+	# Configuration file for RDMA interface
 	TRTYPE=rdma
 	ADRFAM=ipv4
 	TRADDR=192.168.22.1
-	TRSVCID=4422
+	TRSVCID=4422  # Service ID only used by DEM Discovery Controller
 
 **Start Target Endpoint Manager specifying ‘management mode’**
 
@@ -61,11 +61,11 @@ Note 1: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***MAY ONLY be use
 
 Note 2: If the DEM Discovery Controller and DEM Endpoint Manager ***are co-located*** configuration files will be used by both services to define interfaces used for communication with Hosts.
 
-	#This is a comment
+	# Configuration file for RDMA interface
 	TRTYPE=rdma
 	ADRFAM=ipv4
 	TRADDR=192.168.22.2
-	TRSVCID=4422
+	TRSVCID=4422  # Service ID only used by DEM Discovery Controller
 
 **Starting DEM Discovery Controller specifying RESTful interfaces on a port.**
 
