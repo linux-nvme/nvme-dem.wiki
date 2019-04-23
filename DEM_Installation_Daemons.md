@@ -59,7 +59,7 @@ Example RDMA interface on IP-Address “192.168.22.2”.  If the TRSVCID is not 
 
 Note 1: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***MAY ONLY be used if the DEM Discovery Controller is NOT co-located with an NVMe-oF Target driver***.
 
-Note 2: If the DEM Discovery Controller and DEM Endpoint Manager ***are co-located*** configuration files such as the example below will be used by both services to define interfaces used for communication with Hosts.
+Note 2: If the DEM Discovery Controller and DEM Endpoint Manager ***are co-located*** configuration files will be used by both services to define interfaces used for communication with Hosts.
 
 	#This is a comment
 	TRTYPE=rdma
