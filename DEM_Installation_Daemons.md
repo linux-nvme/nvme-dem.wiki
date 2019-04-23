@@ -21,7 +21,7 @@ _This is the fabric interface the DEM will use for NVMe-oF._
 
 _This is done via files ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’ and ‘signature’ are reserved)._
 
-Example RDMA interface on IP-Address “192.168.22.1”.  Note: The specification of a TRSVCID is an indication that the DEM should use this transport for Hosts to connect for retrieval of Discovery Log pages. The TRSVCID is ***only*** used by the DEM daemon. The TRSVCID in the example below is ***not*** used by the Endpoint Manager - TRSVCID used by Target drivers are assigned by administrator through DEM configuration.
+Example RDMA interface on IP-Address “192.168.22.1”.  Note: The specification of a TRSVCID is an indication that the DEM should use this transport for Hosts to connect for retrieval of Discovery Log pages. The TRSVCID in the example below is ***not*** used by the Endpoint Manager - TRSVCID used by Target drivers are assigned by administrator through DEM configuration. This TRSVCID is ***only*** used by the DEM daemon.
 
 	#This is a comment
 	TRTYPE=rdma
