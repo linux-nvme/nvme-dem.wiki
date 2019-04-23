@@ -55,7 +55,9 @@ _This is the fabric interface DEM listens on for Hosts to connect and request Di
 
 _This is done via ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’ and ‘signature’ are reserved)._
 
-Example RDMA interface on IP-Address “192.168.22.2”.  Note: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***can only be used if the DEM Discovery Controller is not co-located with an NVMe-oF Target driver***:
+Example RDMA interface on IP-Address “192.168.22.2”.  If the TRSVCID is not present in a given configuration file, the default TRSVCID for that interface is the pre-assigned NVMe-oF ID "4420".  
+
+Note: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***may only be used if the DEM Discovery Controller is not co-located with an NVMe-oF Target driver***.  
 
 	#This is a comment
 	TRTYPE=rdma
