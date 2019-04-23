@@ -41,7 +41,7 @@ _This is only used for configuration purposes._
 
 **In-Band** management mode on rdma ipv4 address “192.168.22.1” The Service ID is definable, but ***cannot be “4420”***
 
-	# dem-em -t rdma -f ipv4 -a 192.168.22.1 -s 4423
+	# dem-em -t rdma -f ipv4 -a 192.168.22.1 -s 4433
 
 _Starting either in-band or out-of-band DEM-EM reports enumerated devices and interfaces_
 
