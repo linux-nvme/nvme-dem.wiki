@@ -87,13 +87,11 @@ _If run in debug-mode the DEM will not start as a daemon, and all output will be
 
 	# dem-ac -t rdma -f ipv4 -a 192.168.22.200 -s 4420
 
-_Starting either in-band or out-of-band DEM-AC reports enumerated devices and interfaces._
-
 _If run in debug-mode the DEM-AC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
 ### DEM Discovery Monitor (DEM-DM) utility
 
-**Optional component to enable Hosts to monitor DEM-DM and report provisioned NVMe resources as defined by Discovery Log Pages.**
+**Optional component to enable Hosts to monitor a Discovery Controller (DEM or NVMe-oF Target) and report provisioned NVMe resources as defined by Discovery Log Pages.**
 
 **Starting Monitor and point it to the address of the DEM Discovery Controller.**
 
