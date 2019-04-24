@@ -39,7 +39,7 @@ _This is only used for configuration purposes._
 
 	# dem-em -p 22334
 
-**In-Band** management mode on rdma ipv4 address “192.168.22.1” The Service ID is definable, but ***cannot be “4420”.***
+**In-Band** management mode on rdma ipv4 address “192.168.22.1” The Service ID is definable, but ***cannot be “4420” as this would conflict with the Target driver.***
 
 	# dem-em -t rdma -f ipv4 -a 192.168.22.1 -s 4433
 
