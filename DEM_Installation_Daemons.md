@@ -9,7 +9,7 @@ To start using the DEM Management Suite, start the daemons.
 
 ## Detailed instructions:
 
-### DEM Endpoint Manager
+### DEM Endpoint Manager (DEM-EM)
 
 **Optional mechanism for In-band or out-of-band configuration of each Target.**  
 
@@ -47,7 +47,7 @@ _Starting either in-band or out-of-band DEM-EM reports enumerated devices and in
 
 _If run in debug-mode the DEM-EM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
-### DEM Discovery Controller
+### DEM Discovery Controller (DEM)
 
 **Configure fabric interface(s) for Host communication to the DEM Discovery Controller.**
 
@@ -75,7 +75,7 @@ _Default HTTP port is 22345._
 
 _If run in debug-mode the DEM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
-### DEM Auto Connect
+### DEM Auto Connect (DEM-AC) utility
 
 **Optional component to enable Hosts to connect to a Discovery controller (DEM or NVMe-oF Target) and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages.**
 
@@ -91,7 +91,7 @@ _Starting either in-band or out-of-band DEM-AC reports enumerated devices and in
 
 _If run in debug-mode the DEM-AC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
-### DEM Monitor Utility
+### DEM Discovery Monitor (DEM-DM) utility
 
 **Optional component to enable Hosts to monitor DEM-DM and report provisioned NVMe resources as defined by Discovery Log Pages.**
 
