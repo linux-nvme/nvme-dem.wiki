@@ -15,7 +15,7 @@ To start using the DEM Management Suite, start the daemons.
 
 _Only needed if a systems administrator will be remotely managing remote NVMe resources._
 
-**Configure fabric interface(s) the Endpoint Manager will report to the DEM (Discovery Controller).**
+**Configure fabric interface(s) the Endpoint Manager will report to the DEM Discovery Controller.**
 
 _This is the fabric interface the DEM will use for NVMe-oF._
 
@@ -29,21 +29,21 @@ Example RDMA interface on IP-Address “192.168.22.1”.  Note: The specificatio
 	TRADDR=192.168.22.1
 	TRSVCID=4422  # Service ID only used by DEM Discovery Controller
 
-**Start Target Endpoint Manager specifying ‘management mode’**
+**Start Target Endpoint Manager specifying ‘management mode’.**
 
-_This is the mechanism the DEM will use to communicate to the DEM-EM_
+_This is the mechanism the DEM will use to communicate to the DEM-EM._
 
 _This is only used for configuration purposes._
 
-**Out-of-Band** management mode specifying RESTful interfaces on port 22334
+**Out-of-Band** management mode specifying RESTful interfaces on port 22334.
 
 	# dem-em -p 22334
 
-**In-Band** management mode on rdma ipv4 address “192.168.22.1” The Service ID is definable, but ***cannot be “4420”***
+**In-Band** management mode on rdma ipv4 address “192.168.22.1” The Service ID is definable, but ***cannot be “4420”.***
 
 	# dem-em -t rdma -f ipv4 -a 192.168.22.1 -s 4433
 
-_Starting either in-band or out-of-band DEM-EM reports enumerated devices and interfaces_
+_Starting either in-band or out-of-band DEM-EM reports enumerated devices and interfaces._
 
 _If run in debug-mode the DEM-EM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
@@ -57,7 +57,7 @@ _This is done via ifcfg-like files under /etc/nvme/nvmeof-dem (file ‘config’
 
 Example RDMA interface on IP-Address “192.168.22.2”.  If the TRSVCID is not present in a given configuration file, the default TRSVCID for that interface is the pre-assigned NVMe-oF ID "4420".  
 
-Note 1: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***MAY ONLY be used if the DEM Discovery Controller is NOT co-located with an NVMe-oF Target driver***.
+Note 1: TRSVCID “4420” is the pre-assigned NVMe-oF ID and ***MAY ONLY be used if the DEM Discovery Controller is NOT co-located with an NVMe-oF Target driver.***
 
 Note 2: If the DEM Discovery Controller and DEM Endpoint Manager ***are co-located*** configuration files will be used by both services to define interfaces used for communication with Hosts.
 
@@ -69,19 +69,19 @@ Note 2: If the DEM Discovery Controller and DEM Endpoint Manager ***are co-locat
 
 **Starting DEM Discovery Controller specifying RESTful interfaces on a port.**
 
-_Default HTTP port is 22345_
+_Default HTTP port is 22345._
 
 	# dem –p <HTTP port id>
 
-_Starting either in-band or out-of-band DEM reports enumerated devices and interfaces_
+_Starting either in-band or out-of-band DEM reports enumerated devices and interfaces._
 
 _If run in debug-mode the DEM will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
 ### DEM Auto Connect
 
-**Optional component to enable Hosts to connect to a Discovery controller (DEM or NVMe-oF Target) and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages**
+**Optional component to enable Hosts to connect to a Discovery controller (DEM or NVMe-oF Target) and automatically connect to provisioned NVMe resources as defined by Discovery Log Pages.**
 
-**Starting Auto Connect to address of the DEM Discovery Controller**
+**Starting Auto Connect to address of the DEM Discovery Controller.**
 
 	# dem-ac -t rdma -f ipv4 -a 192.168.22.2 -s 4422
 
@@ -89,18 +89,18 @@ _If run in debug-mode the DEM will not start as a daemon, and all output will be
 
 	# dem-ac -t rdma -f ipv4 -a 192.168.22.200 -s 4420
 
-_Starting either in-band or out-of-band DEM-AC reports enumerated devices and interfaces_
+_Starting either in-band or out-of-band DEM-AC reports enumerated devices and interfaces._
 
 _If run in debug-mode the DEM-AC will not start as a daemon, and all output will be sent to stdout rather than to /var/log/…_
 
 ### DEM Monitor Utility
 
-**Optional component to enable Hosts to monitor DEM-DM and report provisioned NVMe resources as defined by Discovery Log Pages**
+**Optional component to enable Hosts to monitor DEM-DM and report provisioned NVMe resources as defined by Discovery Log Pages.**
 
-**Starting Monitor and point it to the address of the DEM Discovery Controller**
+**Starting Monitor and point it to the address of the DEM Discovery Controller.**
 
 	# dem-dm -t rdma -f ipv4 -a 192.168.22.2 -s 4422
 
-**Starting Monitor and point it to the address of an NVMe-oF Target Discovery Controller**
+**Starting Monitor and point it to the address of an NVMe-oF Target Discovery Controller.**
 
 	# dem-dm -t rdma -f ipv4 -a 192.168.22.200 -s 4420
