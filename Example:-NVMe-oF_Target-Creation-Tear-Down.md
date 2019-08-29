@@ -37,7 +37,7 @@ Example on Redhat Linux using NVMe-oF RDMA transport.  Prerequisites - Load modu
 
         ln –s /sys/kernel/config/nvmet/hosts/h1_nqn /sys/kernel/config/nvmet/subsystems/subsys1/allowed_hosts/h1_nqn
 
-### **Summary: To tear down an Exported Logical NVM Subsystem:**
+### **Summary: To tear down an Exported Logical NVM Subsystem: (Provided it is not connected by any host/initaiator)***
 1.	Revoke Host Access to the Exported Logical NVM Subsystem
 2.	Optional: Remove the Known Host List Entry, provided the Host NQN to be removed is:
 a.	not granted access to ANY Exported Logical NVM Subsystems on this Target
