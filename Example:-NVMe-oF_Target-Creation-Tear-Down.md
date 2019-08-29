@@ -1,19 +1,18 @@
-Authors: Phil Cayton (Intel), Rajalaxmi Angadi (Intel)
+## Example NVMe oF_Target Creation Tear Down on Redhat Linux using NVMe-oF RDMA transport.  
+### Authors: Phil Cayton (Intel), Rajalaxmi Angadi (Intel)
 
-Redhat Linux using NVMe-oF RDMA transport.  
+Prerequisite: Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Target with an RDMA adapter up with an address of 192.168.11.11
 
-Prerequisites - Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Target with an RDMA adapter up with an address of 192.168.11.11
-
-### **Summary to configure and enable an Exported Logical NVM Subsystem, restrict access to specific Hosts and grant a specific Host access:** 
+### **Summary: to configure and enable an Exported Logical NVM Subsystem, restrict access to specific Hosts and grant a specific Host access** 
 1.	Create an Exported Logical NVM Subsystem
 2.	Configure an Exported Logical Namespace (create an Exported Logical Namespace ID, associate it with an Underlying Namespace ID, and enable the Exported Logical Namespace). 
-          In this example the Exported Logical NVM Subsystem is restricted so ‘attr_allow_any_host’ is set to 0
+     * Note: In this example the Exported Logical NVM Subsystem is restricted so ‘attr_allow_any_host’ is set to 0
 3.	Configure the Exported Logical Port (create an Exported Logical Port associate it with an Underlying Port, and assign a Transport Service ID and optional attributes)
 4.	Link the Exported Logical Port and the Exported Logical NVM Subsystem
 5.	Add an entry to the Known Host List
 6.	Grant Host Access by linking an entry from the Known Host List to the Exported Logical NVM Subsystem’s ‘allowed hosts’
 
-**Steps to configure and enable an Exported Logical NVM Subsystem as summarized above:**
+### **Detailed steps to configure and enable an Exported Logical NVM Subsystem as summarized above:**
 1. Create the Exported Logical NVM Subsystem
 
          mkdir /sys/kernel/config/nvmet/subsystems/subsys1
@@ -45,14 +44,14 @@ Prerequisites - Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Targ
 ### **Summary: To tear down an Exported Logical NVM Subsystem: (Provided it is not connected by any host/initaiator)***
 1.	Revoke Host Access to the Exported Logical NVM Subsystem
 2.	Optional: Remove the Known Host List Entry, provided the Host NQN to be removed is:
-a.	not granted access to ANY Exported Logical NVM Subsystems on this Target
-b.	not going to be used to grant access to any Exported Logical Subsystems on this Target
+    * not granted access to ANY Exported Logical NVM Subsystems on this Target
+    * not going to be used to grant access to any Exported Logical Subsystems on this Target
 3.	Unlink the Exported Logical Port from the Exported Logical NVM Subsystem
 4.	Delete the Exported Logical Port
 5.	Delete the Exported Logical Namespace
 6.	Delete the Exported Logical NVM Subsystem
 
-**Steps to tear down an Exported Logical NVM Subsystem with restricted access as summarized above:**
+### **Steps to tear down an Exported Logical NVM Subsystem with restricted access as summarized above:**
 1.	Revoke Host Access to the Exported Logical NVM Subsystem
 
         rm /sys/kernel/config/nvmet/subsystems/subsys1/allowed_hosts/h1_nqn
