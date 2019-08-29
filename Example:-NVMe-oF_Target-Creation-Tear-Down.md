@@ -6,7 +6,8 @@ Prerequisites - Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Targ
 
 ### **Summary to configure and enable an Exported Logical NVM Subsystem, restrict access to specific Hosts and grant a specific Host access:** 
 1.	Create an Exported Logical NVM Subsystem
-2.	Configure an Exported Logical Namespace (create an Exported Logical Namespace ID, associate it with an Underlying Namespace ID, and enable the Exported Logical Namespace).  In this example the Exported Logical NVM Subsystem is restricted so ‘attr_allow_any_host’ is set to 0
+2.	Configure an Exported Logical Namespace (create an Exported Logical Namespace ID, associate it with an Underlying Namespace ID, and enable the Exported Logical Namespace). 
+          In this example the Exported Logical NVM Subsystem is restricted so ‘attr_allow_any_host’ is set to 0
 3.	Configure the Exported Logical Port (create an Exported Logical Port associate it with an Underlying Port, and assign a Transport Service ID and optional attributes)
 4.	Link the Exported Logical Port and the Exported Logical NVM Subsystem
 5.	Add an entry to the Known Host List
