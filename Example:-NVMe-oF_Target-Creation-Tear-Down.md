@@ -1,4 +1,7 @@
-Example on Redhat Linux using NVMe-oF RDMA transport.  Prerequisites - Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Target with an RDMA adapter up with an address of 192.168.11.11
+Example on Redhat Linux using NVMe-oF RDMA transport.  
+Authors: Phil Cayton (Intel), Rajalaxmi Angadi (Intel)
+
+Prerequisites - Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Target with an RDMA adapter up with an address of 192.168.11.11
 
 ### **Summary to configure and enable an Exported Logical NVM Subsystem, restrict access to specific Hosts and grant a specific Host access:** 
 1.	Create an Exported Logical NVM Subsystem
