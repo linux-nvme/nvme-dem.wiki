@@ -1,4 +1,4 @@
-## Example NVMe oF_Target Creation Tear Down on Redhat Linux using NVMe-oF RDMA transport.  
+## Example NVMe oF Target Creation Tear Down on Redhat Linux using NVMe-oF RDMA transport.  
 ### Authors: Phil Cayton (Intel), Rajalaxmi Angadi (Intel)
 
 Prerequisite: Load modules (configfs, nvme, nvmet, nvmet_rdma) on NVMe-oF Target with an RDMA adapter up with an address of 192.168.11.11
